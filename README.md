@@ -1,6 +1,16 @@
+> [!IMPORTANT]
+> JuliaLowering is now part of the Julia project. Development has moved to
+> [`JuliaLowering/` in the `JuliaLang/julia` repository](https://github.com/JuliaLang/julia/tree/master/JuliaLowering)
+> (Julia 1.14+), and this repository is no longer maintained.
+>
+> Please open new issues and pull requests in [JuliaLang/julia](https://github.com/JuliaLang/julia).
+> Open issues from this repository have been transferred there and carry the
+> [`compiler:lowering`](https://github.com/JuliaLang/julia/issues?q=is%3Aissue%20state%3Aopen%20label%3Acompiler%3Alowering)
+> label.
+
 # JuliaLowering
 
-[![Build Status](https://github.com/c42f/JuliaLowering.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/c42f/JuliaLowering.jl/actions/workflows/CI.yml?query=branch%3Amain)
+[![Build Status](https://github.com/JuliaLang/JuliaLowering.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/JuliaLang/JuliaLowering.jl/actions/workflows/CI.yml?query=branch%3Amain)
 
 JuliaLowering.jl is an experimental port of Julia's code lowering compiler
 passes, written in Julia itself. "Code lowering" is the set of compiler passes
