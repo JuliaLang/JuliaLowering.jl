@@ -10,7 +10,7 @@
 
 # JuliaLowering
 
-[![Build Status](https://github.com/c42f/JuliaLowering.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/c42f/JuliaLowering.jl/actions/workflows/CI.yml?query=branch%3Amain)
+[![Build Status](https://github.com/JuliaLang/JuliaLowering.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/JuliaLang/JuliaLowering.jl/actions/workflows/CI.yml?query=branch%3Amain)
 
 JuliaLowering.jl is an experimental port of Julia's code lowering compiler
 passes, written in Julia itself. "Code lowering" is the set of compiler passes
